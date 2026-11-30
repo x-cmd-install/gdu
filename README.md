@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,232 · **Forks**: 268 · **Open issues**: 268 · **Contributors**: 91
+- **Stars**: 6,233 · **Forks**: 268 · **Open issues**: 268 · **Contributors**: 91
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 54 | 16 | 5 | 3 | 48 |
-| last60d | 2026-09-30 | 2 | 71 | 17 | 9 | 3 | 75 |
-| 90d | 2026-08-31 | 2 | 97 | 17 | 13 | 4 | 101 |
-| last180d | 2026-06-02 | 3 | 143 | 17 | 22 | 5 | 153 |
-| 360d | 2025-12-04 | 10 | 223 | 17 | 40 | 11 | 246 |
-| last720d | 2024-12-09 | 14 | 256 | 17 | 60 | 17 | 305 |
+| 30d | 2026-10-31 | 1 | 51 | 16 | 5 | 3 | 48 |
+| last60d | 2026-10-01 | 2 | 70 | 17 | 9 | 3 | 75 |
+| 90d | 2026-09-01 | 2 | 94 | 17 | 13 | 4 | 101 |
+| last180d | 2026-06-03 | 3 | 143 | 17 | 22 | 5 | 153 |
+| 360d | 2025-12-05 | 10 | 222 | 17 | 40 | 11 | 246 |
+| last720d | 2024-12-10 | 14 | 256 | 17 | 60 | 17 | 305 |
 
 ## Release assets
 
@@ -101,25 +101,6 @@ Lowest-scoring checks:
 | [sha256sums.txt](https://github.com/dundee/gdu/releases/download/v5.39.0/sha256sums.txt) | 2.5 KiB | `other` |
 | [sha256sums.txt.asc](https://github.com/dundee/gdu/releases/download/v5.39.0/sha256sums.txt.asc) | 833 B | `other` |
 
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/gdu). **28** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.36.1` | ⚠️ outdated |
-| Debian 14 | `5.36.1` | ⚠️ outdated |
-| Debian 13 | `5.25.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.25.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.25.0` | ⚠️ outdated |
-| Arch | `5.39.0` | ✅ latest |
-| Homebrew | `5.39.0` | ✅ latest |
-| Fedora rawhide | `5.32.0` | ⚠️ outdated |
-| Nix unstable | `5.39.0` | ✅ latest |
-| Void | `5.39.0` | ✅ latest |
-| Alpine edge | `5.39.0` | ✅ latest |
-| openSUSE Tumbleweed | `5.36.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gdu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -129,4 +110,4 @@ Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:53:10Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:41:30Z._
