@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,233 · **Forks**: 268 · **Open issues**: 268 · **Contributors**: 91
+- **Stars**: 6,233 · **Forks**: 268 · **Open issues**: 269 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 377 · **Open PRs**: 19 · **Closed issues**: 229 · **Open issues**: 39 · **Commits**: 1007
+- **Releases**: 97 · **Merged PRs**: 377 · **Open PRs**: 19 · **Closed issues**: 229 · **Open issues**: 40 · **Commits**: 1007
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 51 | 16 | 5 | 3 | 48 |
-| last60d | 2026-10-01 | 2 | 70 | 17 | 9 | 3 | 75 |
-| 90d | 2026-09-01 | 2 | 94 | 17 | 13 | 4 | 101 |
-| last180d | 2026-06-03 | 3 | 143 | 17 | 22 | 5 | 153 |
-| 360d | 2025-12-05 | 10 | 222 | 17 | 40 | 11 | 246 |
-| last720d | 2024-12-10 | 14 | 256 | 17 | 60 | 17 | 305 |
+| 30d | 2026-11-01 | 1 | 50 | 16 | 5 | 4 | 48 |
+| last60d | 2026-10-02 | 2 | 70 | 17 | 9 | 4 | 75 |
+| 90d | 2026-09-02 | 2 | 92 | 17 | 13 | 5 | 101 |
+| last180d | 2026-06-04 | 3 | 143 | 17 | 22 | 6 | 153 |
+| 360d | 2025-12-06 | 10 | 222 | 17 | 40 | 12 | 246 |
+| last720d | 2024-12-11 | 14 | 256 | 17 | 60 | 18 | 305 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:41:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:03:07Z._
