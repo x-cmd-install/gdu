@@ -14,12 +14,12 @@ x install gdu
 
 ## Code insight
 
-Total: **50,403** lines of code across **400** files in the top 5 languages.
+Total: **50,476** lines of code across **403** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 43,140 | 4,231 | 8,190 | 355 |
-| Tsx | 2,679 | 126 | 283 | 19 |
+| Go | 43,203 | 4,246 | 8,208 | 358 |
+| Tsx | 2,689 | 127 | 286 | 19 |
 | Json | 2,397 | 0 | 4 | 7 |
 | TypeScript | 985 | 102 | 135 | 17 |
 | Css | 567 | 6 | 94 | 2 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,259 · **Forks**: 275 · **Open issues**: 270 · **Contributors**: 101
+- **Stars**: 6,263 · **Forks**: 276 · **Open issues**: 271 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 414 · **Open PRs**: 7 · **Closed issues**: 234 · **Open issues**: 36 · **Commits**: 1048
+- **Releases**: 98 · **Merged PRs**: 416 · **Open PRs**: 7 · **Closed issues**: 234 · **Open issues**: 37 · **Commits**: 1050
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 77 | 4 | 4 | 2 | 72 |
-| last60d | 2026-10-09 | 2 | 106 | 5 | 10 | 2 | 115 |
-| 90d | 2026-09-09 | 3 | 122 | 5 | 14 | 3 | 136 |
-| last180d | 2026-06-11 | 4 | 174 | 5 | 25 | 3 | 192 |
-| 360d | 2025-12-13 | 11 | 255 | 5 | 43 | 10 | 281 |
-| last720d | 2024-12-18 | 15 | 293 | 5 | 65 | 14 | 346 |
+| 30d | 2026-11-09 | 1 | 76 | 3 | 3 | 3 | 74 |
+| last60d | 2026-10-10 | 2 | 108 | 5 | 10 | 3 | 117 |
+| 90d | 2026-09-10 | 3 | 121 | 5 | 13 | 3 | 138 |
+| last180d | 2026-06-12 | 4 | 176 | 5 | 25 | 4 | 194 |
+| 360d | 2025-12-14 | 11 | 257 | 5 | 43 | 11 | 283 |
+| last720d | 2024-12-19 | 15 | 295 | 5 | 64 | 15 | 348 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:40:53Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:00:09Z._
