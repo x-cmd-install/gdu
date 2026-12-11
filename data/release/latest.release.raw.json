@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 33333206,
       "digest": "sha256:1bc722098743448f51f66737fd246722eeecb65851bc3e67d0a53418bc34cb45",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:45Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu-6.0.0.tgz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4460,
       "digest": "sha256:4b18ec9d1dad1f56fbd57dfbec10e8c9d79a0566133219de02e7c8a10aeea759",
-      "download_count": 102,
+      "download_count": 110,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu.1.tgz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8137784,
       "digest": "sha256:0440a45be7955a932f675435f678889a81f5148e876191b4595599f18759597f",
-      "download_count": 44,
+      "download_count": 52,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_darwin_amd64.tgz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7562208,
       "digest": "sha256:7c149764a74b7d153a0d192109fa6d35162ccaaa517e5661816949ff1c1b1933",
-      "download_count": 110,
+      "download_count": 141,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_darwin_arm64.tgz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7747327,
       "digest": "sha256:99c9278081935be247337d85247cf593087cb4506e3417738db5e0629a129bd2",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_386.tgz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8403550,
       "digest": "sha256:a65ac69f50eba435e3a095e1e83a6749e1c90674773c471887050bee9ea21e66",
-      "download_count": 809,
+      "download_count": 1011,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_amd64.tgz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8070066,
       "digest": "sha256:c0de68a7f58f69216804d46c3bc24c22a630e770e33081c833cb3a13a6e29d93",
-      "download_count": 94,
+      "download_count": 126,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_amd64_static.tgz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7322295,
       "digest": "sha256:27c15cf3a7c6d85076e948f02db914501302a91f41e57ea54a7627479900d217",
-      "download_count": 424,
+      "download_count": 549,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_arm64.tgz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 7662572,
       "digest": "sha256:0e05a46a65c8f010f7a702a1b7447f75b4043241082890c85719a2c279e34b16",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_armv7l.tgz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 5687670,
       "digest": "sha256:8a5fa258eddc08254e7bd7b55b84abbb477b486e3b49786cd681170c9be2c5df",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_mips64.tgz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 5802086,
       "digest": "sha256:d01896c057362fe8851e5b68196217566a889ac176220cdadae58a84e242e1e0",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_mipsle.tgz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 7912061,
       "digest": "sha256:6e4c1f9e4e19b66239f7bdad3dfcb8db0219c91e623afc47173e02feaae56fcd",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_netbsd_amd64.tgz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 7923996,
       "digest": "sha256:a9fee930ce1a1d240c87e4b696b9b67103f3df4b21ed90ca2cb641510d3d9092",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_openbsd_amd64.tgz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8135421,
       "digest": "sha256:832cf6301fd61fdfabdb363c44bc6c4abd18f44d1a333c9e7620bfe459a79eb5",
-      "download_count": 584,
+      "download_count": 690,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_windows_amd64.exe.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 7314026,
       "digest": "sha256:c8020945930f2ec5e08b8d621c60d5a4e3de7337b67fc21124cec00a3df9e76e",
-      "download_count": 19,
+      "download_count": 23,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_windows_arm64.exe.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 2595,
       "digest": "sha256:c69edeecf95c5e77d0eabc003f2ec0d39fd7dbb9aa1fde73e1f3bef2d5752f0c",
-      "download_count": 134,
+      "download_count": 204,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/sha256sums.txt"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:77b991c8af8b0d761d3d89a634f6dbe65e261442766f1c90c8995ef5897a88f9",
-      "download_count": 15,
+      "download_count": 21,
       "created_at": "2026-12-07T21:18:43Z",
       "updated_at": "2026-12-07T21:18:44Z",
       "browser_download_url": "https://github.com/dundee/gdu/releases/download/v6.0.0/sha256sums.txt.asc"
