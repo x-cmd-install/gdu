@@ -14,11 +14,11 @@ x install gdu
 
 ## Code insight
 
-Total: **51,257** lines of code across **406** files in the top 5 languages.
+Total: **51,286** lines of code across **406** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 43,984 | 4,350 | 8,315 | 361 |
+| Go | 44,013 | 4,354 | 8,314 | 361 |
 | Tsx | 2,689 | 127 | 286 | 19 |
 | Json | 2,397 | 0 | 4 | 7 |
 | TypeScript | 985 | 102 | 135 | 17 |
@@ -26,13 +26,13 @@ Total: **51,257** lines of code across **406** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.1 / 10**
+Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/28 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.0.0` (2026-12-07)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 6,277 · **Forks**: 283 · **Open issues**: 275 · **Contributors**: 106
+- **Stars**: 6,278 · **Forks**: 283 · **Open issues**: 275 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 427 · **Open PRs**: 9 · **Closed issues**: 240 · **Open issues**: 35 · **Commits**: 1061
+- **Releases**: 98 · **Merged PRs**: 428 · **Open PRs**: 8 · **Closed issues**: 240 · **Open issues**: 35 · **Commits**: 1062
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 72 | 5 | 8 | 2 | 59 |
-| last60d | 2026-10-14 | 2 | 117 | 6 | 14 | 2 | 125 |
-| 90d | 2026-09-14 | 3 | 129 | 7 | 18 | 2 | 145 |
-| last180d | 2026-06-16 | 4 | 187 | 7 | 30 | 3 | 205 |
-| 360d | 2025-12-18 | 11 | 265 | 7 | 48 | 10 | 294 |
-| last720d | 2024-12-23 | 15 | 306 | 7 | 69 | 14 | 359 |
+| 30d | 2026-11-14 | 1 | 60 | 4 | 8 | 2 | 60 |
+| last60d | 2026-10-15 | 2 | 117 | 5 | 14 | 2 | 126 |
+| 90d | 2026-09-15 | 3 | 130 | 6 | 18 | 2 | 146 |
+| last180d | 2026-06-17 | 4 | 188 | 6 | 30 | 3 | 206 |
+| 360d | 2025-12-19 | 11 | 266 | 6 | 48 | 10 | 295 |
+| last720d | 2024-12-24 | 15 | 307 | 6 | 69 | 14 | 360 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:46:51Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:54:58Z._
