@@ -14,11 +14,11 @@ x install gdu
 
 ## Code insight
 
-Total: **51,286** lines of code across **406** files in the top 5 languages.
+Total: **51,398** lines of code across **408** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 44,013 | 4,354 | 8,314 | 361 |
+| Go | 44,125 | 4,354 | 8,324 | 363 |
 | Tsx | 2,689 | 127 | 286 | 19 |
 | Json | 2,397 | 0 | 4 | 7 |
 | TypeScript | 985 | 102 | 135 | 17 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.0.0` (2026-12-07)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 6,278 · **Forks**: 283 · **Open issues**: 275 · **Contributors**: 107
+- **Stars**: 6,280 · **Forks**: 284 · **Open issues**: 276 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 428 · **Open PRs**: 8 · **Closed issues**: 240 · **Open issues**: 35 · **Commits**: 1062
+- **Releases**: 98 · **Merged PRs**: 432 · **Open PRs**: 9 · **Closed issues**: 240 · **Open issues**: 36 · **Commits**: 1066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 60 | 4 | 8 | 2 | 60 |
-| last60d | 2026-10-15 | 2 | 117 | 5 | 14 | 2 | 126 |
-| 90d | 2026-09-15 | 3 | 130 | 6 | 18 | 2 | 146 |
-| last180d | 2026-06-17 | 4 | 188 | 6 | 30 | 3 | 206 |
-| 360d | 2025-12-19 | 11 | 266 | 6 | 48 | 10 | 295 |
-| last720d | 2024-12-24 | 15 | 307 | 6 | 69 | 14 | 360 |
+| 30d | 2026-11-15 | 1 | 59 | 5 | 8 | 3 | 64 |
+| last60d | 2026-10-16 | 2 | 121 | 6 | 14 | 3 | 130 |
+| 90d | 2026-09-16 | 3 | 132 | 7 | 18 | 3 | 150 |
+| last180d | 2026-06-18 | 4 | 191 | 7 | 29 | 4 | 210 |
+| 360d | 2025-12-20 | 11 | 270 | 7 | 48 | 11 | 299 |
+| last720d | 2024-12-25 | 15 | 311 | 7 | 69 | 15 | 364 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gdu lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:54:58Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:32:34Z._
