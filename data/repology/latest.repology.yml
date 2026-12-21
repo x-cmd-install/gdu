@@ -16,23 +16,27 @@
   subrepo: main
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
   licenses:
     - MIT
-- repo: slackbuilds
-  srcname: system/gdu
-  visiblename: system/gdu
-  version: 5.39.0
-  origversion: null
-  status: newest
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: gdu
+  binnames:
+    - gdu
+  visiblename: gdu
+  version: 4.6.3
+  origversion: 4.6.3-1
+  status: outdated
   maintainers:
-    - meyerwork22@gmail.com
+    - team+pkg-go@tracker.debian.org
+    - daniel@milde.cz
   categories:
-    - system
-- repo: kali_rolling
-  subrepo: main
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: gdu
   binnames:
     - gdu
@@ -45,21 +49,17 @@
     - daniel@milde.cz
   categories:
     - misc
-- repo: liguros_stable
-  srcname: sys-fs/gdu
-  visiblename: sys-fs/gdu
-  version: 5.14.0
+- repo: stalix_dev
+  srcname: bin/gdu
+  binname: bin/gdu
+  visiblename: bin/gdu
+  version: 6.0.0
   origversion: null
-  status: legacy
-  summary: Disk usage analyzer with console interface written in Go
+  status: newest
   maintainers:
-    - fallback-mnt-liguros@repology
-  licenses:
-    - Apache-2.0
-    - BSD
-    - MIT
+    - anton@samokhvalov.xyz
   categories:
-    - sys-fs
+    - bin
 - repo: alpine_3_20
   subrepo: community
   srcname: gdu
@@ -125,6 +125,20 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gdu
+  binnames:
+    - gdu
+  visiblename: gdu
+  version: 5.25.0
+  origversion: 5.25.0-1+rpi1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - daniel@milde.cz
+  categories:
+    - admin
 - repo: alpine_3_22
   subrepo: community
   srcname: gdu
@@ -184,6 +198,32 @@
   visiblename: gdu-doc
   version: 5.36.1
   origversion: 5.36.1-r2
+  status: outdated
+  summary: Fast disk usage calculator with console interface (documentation)
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gdu
+  binname: gdu
+  visiblename: gdu
+  version: 5.39.0
+  origversion: 5.39.0-r0
+  status: outdated
+  summary: Fast disk usage calculator with console interface
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gdu
+  binname: gdu-doc
+  visiblename: gdu-doc
+  version: 5.39.0
+  origversion: 5.39.0-r0
   status: outdated
   summary: Fast disk usage calculator with console interface (documentation)
   maintainers:
@@ -195,8 +235,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-r0
+  version: 6.0.0
+  origversion: 6.0.0-r0
   status: newest
   summary: Fast disk usage calculator with console interface
   maintainers:
@@ -208,8 +248,8 @@
   srcname: gdu
   binname: gdu-doc
   visiblename: gdu-doc
-  version: 5.39.0
-  origversion: 5.39.0-r0
+  version: 6.0.0
+  origversion: 6.0.0-r0
   status: newest
   summary: Fast disk usage calculator with console interface (documentation)
   maintainers:
@@ -236,8 +276,8 @@
   binnames:
     - gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-alt1
+  version: 6.0.0
+  origversion: 6.0.0-alt1
   status: newest
   summary: Fast disk usage analyzer with console interface written in Go
   maintainers:
@@ -252,7 +292,7 @@
   visiblename: gdu
   version: 5.39.0
   origversion: 5.39.0-1
-  status: newest
+  status: outdated
   summary: A CLI disk usage analyzer
   maintainers:
     - fallback-mnt-aosc@repology
@@ -263,8 +303,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer
   licenses:
@@ -273,8 +313,8 @@
   srcname: gdu-bin
   binname: gdu-bin
   visiblename: gdu-bin
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer
   maintainers:
@@ -331,7 +371,7 @@
   visiblename: Go Disk Usage
   version: 5.39.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Disk usage analyzer with console interface written in Go
 - repo: debian_11
   subrepo: bullseye/main
@@ -411,34 +451,6 @@
   visiblename: gdu
   version: 5.25.0
   origversion: 5.25.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - daniel@milde.cz
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: gdu
-  binnames:
-    - gdu
-  visiblename: gdu
-  version: 4.6.3
-  origversion: 4.6.3-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - daniel@milde.cz
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: gdu
-  binnames:
-    - gdu
-  visiblename: gdu
-  version: 5.36.1
-  origversion: 5.36.1-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -536,22 +548,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: gdu
-  binnames:
-    - gdu
-    - gdu-debuginfo
-    - gdu-debugsource
-  visiblename: gdu
-  version: 5.31.0
-  origversion: 5.31.0-1.fc43
-  status: legacy
-  summary: Fast disk usage analyzer with console interface written in Go
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: gdu
   binnames:
@@ -562,6 +558,22 @@
   version: 5.32.0
   origversion: 5.32.0-1.fc43
   status: outdated
+  summary: Fast disk usage analyzer with console interface written in Go
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: gdu
+  binnames:
+    - gdu
+    - gdu-debuginfo
+    - gdu-debugsource
+  visiblename: gdu
+  version: 5.31.0
+  origversion: 5.31.0-1.fc43
+  status: legacy
   summary: Fast disk usage analyzer with console interface written in Go
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT
@@ -620,8 +632,8 @@
   binname: gdu
   visiblename: sysutils/gdu
   version: 5.39.0
-  origversion: null
-  status: newest
+  origversion: 5.39.0_1
+  status: outdated
   summary: Disk usage analyzer with console interface written in Go
   maintainers:
     - daniel.engberg.lists@pyret.net
@@ -631,6 +643,22 @@
   srcname: sys-fs/gdu
   visiblename: sys-fs/gdu
   version: 5.39.0
+  origversion: null
+  status: legacy
+  summary: Fast disk usage analyzer with console interface written in Go
+  maintainers:
+    - dev@dyama.net
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+  categories:
+    - sys-fs
+- repo: gentoo_ovl_guru
+  srcname: sys-fs/gdu
+  visiblename: sys-fs/gdu
+  version: 6.0.0
   origversion: null
   status: newest
   summary: Fast disk usage analyzer with console interface written in Go
@@ -654,7 +682,7 @@
 - repo: homebrew
   srcname: gdu
   visiblename: gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
   summary: Disk usage analyzer with console interface written in Go
@@ -665,6 +693,35 @@
   origversion: null
   status: rolling
   summary: Disk usage analyzer with console interface written in Go
+- repo: kali_rolling
+  subrepo: main
+  srcname: gdu
+  binnames:
+    - gdu
+  visiblename: gdu
+  version: 5.36.1
+  origversion: 5.36.1-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - daniel@milde.cz
+  categories:
+    - misc
+- repo: liguros_stable
+  srcname: sys-fs/gdu
+  visiblename: sys-fs/gdu
+  version: 5.14.0
+  origversion: null
+  status: legacy
+  summary: Disk usage analyzer with console interface written in Go
+  maintainers:
+    - fallback-mnt-liguros@repology
+  licenses:
+    - Apache-2.0
+    - BSD
+    - MIT
+  categories:
+    - sys-fs
 - repo: liguros_stable
   srcname: sys-fs/gdu
   visiblename: sys-fs/gdu
@@ -683,9 +740,25 @@
 - repo: liguros_develop
   srcname: sys-fs/gdu
   visiblename: sys-fs/gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
+  summary: Fast disk usage analyzer with console interface written in Go
+  maintainers:
+    - dev@dyama.net
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+  categories:
+    - sys-fs
+- repo: liguros_develop
+  srcname: sys-fs/gdu
+  visiblename: sys-fs/gdu
+  version: 5.39.0
+  origversion: null
+  status: legacy
   summary: Fast disk usage analyzer with console interface written in Go
   maintainers:
     - dev@dyama.net
@@ -700,7 +773,7 @@
   srcname: sysutils/gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
   summary: Disk usage analyzer with console interface written in Go
@@ -743,8 +816,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer
   licenses:
@@ -754,8 +827,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer
   licenses:
@@ -765,8 +838,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer
   licenses:
@@ -775,8 +848,8 @@
   srcname: mingw-w64-gdu
   binname: mingw-w64-clang-x86_64-gdu
   visiblename: mingw-w64-clang-x86_64-gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer (mingw-w64)
   licenses:
@@ -785,8 +858,8 @@
   srcname: mingw-w64-gdu
   binname: mingw-w64-clang-aarch64-gdu
   visiblename: mingw-w64-clang-aarch64-gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer (mingw-w64)
   licenses:
@@ -795,8 +868,8 @@
   srcname: mingw-w64-gdu
   binname: mingw-w64-ucrt-x86_64-gdu
   visiblename: mingw-w64-ucrt-x86_64-gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: newest
   summary: Fast disk usage analyzer (mingw-w64)
   licenses:
@@ -861,10 +934,22 @@
     - zowoq@github
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: gdu
   visiblename: gdu
   version: 5.39.0
+  origversion: null
+  status: outdated
+  summary: Disk usage analyzer with console interface
+  maintainers:
+    - mail@fabian-affolter.ch
+    - zowoq@github
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: gdu
+  visiblename: gdu
+  version: 6.0.0
   origversion: null
   status: newest
   summary: Disk usage analyzer with console interface
@@ -894,24 +979,13 @@
     - gdu-debugsource
   visiblename: gdu
   version: 5.36.1
-  origversion: 5.36.1-1.1
+  origversion: 5.36.1-1.2
   status: outdated
   summary: Fast disk usage analyzer with console interface
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: gdu
-  binname: gdu
-  visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0-1
-  status: newest
-  summary: Fast disk usage analyzer
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: gdu
@@ -996,27 +1070,23 @@
     - daniel@milde.cz
   categories:
     - admin
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gdu
-  binnames:
-    - gdu
-  visiblename: gdu
-  version: 5.25.0
-  origversion: 5.25.0-1+rpi1
-  status: outdated
+- repo: slackbuilds
+  srcname: system/gdu
+  visiblename: system/gdu
+  version: 6.0.0
+  origversion: null
+  status: newest
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - daniel@milde.cz
+    - meyerwork22@gmail.com
   categories:
-    - admin
+    - system
 - repo: solus
   srcname: gdu
   binname: gdu
   visiblename: gdu
   version: 5.39.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Pretty fast disk usage analyzer written in Go.
   maintainers:
     - dinimixis@vivaldi.net
@@ -1030,7 +1100,7 @@
   visiblename: gdu-dbginfo
   version: 5.39.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for gdu
   maintainers:
     - dinimixis@vivaldi.net
@@ -1042,18 +1112,7 @@
   srcname: bin/gdu
   binname: bin/gdu
   visiblename: bin/gdu
-  version: 5.39.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/gdu
-  binname: bin/gdu
-  visiblename: bin/gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
   maintainers:
@@ -1064,26 +1123,12 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
+  version: 6.0.0
   origversion: null
   status: newest
   summary: Fast disk usage analyzer with console interface written in Go
   maintainers:
     - termux@github
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: gdu
-  binnames:
-    - gdu
-  visiblename: gdu
-  version: 5.13.2
-  origversion: 5.13.2-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - daniel@milde.cz
-  categories:
-    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: gdu
@@ -1098,17 +1143,17 @@
     - daniel@milde.cz
   categories:
     - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble-updates/universe
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
   srcname: gdu
   binnames:
     - gdu
   visiblename: gdu
-  version: 5.25.0
-  origversion: 5.25.0-1ubuntu0.24.04.3
+  version: 5.13.2
+  origversion: 5.13.2-1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - team+pkg-go@tracker.debian.org
     - daniel@milde.cz
   categories:
     - universe/misc
@@ -1123,6 +1168,20 @@
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
+    - daniel@milde.cz
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: gdu
+  binnames:
+    - gdu
+  visiblename: gdu
+  version: 5.25.0
+  origversion: 5.25.0-1ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - daniel@milde.cz
   categories:
     - universe/misc
@@ -1201,8 +1260,8 @@
   srcname: gdu
   binname: gdu
   visiblename: gdu
-  version: 5.39.0
-  origversion: 5.39.0_1
+  version: 6.0.0
+  origversion: 6.0.0_1
   status: newest
   summary: Disk usage analyzer intended primarily for SSD disks
   maintainers:
